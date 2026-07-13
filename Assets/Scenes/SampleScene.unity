@@ -5026,7 +5026,7 @@ GameObject:
   - component: {fileID: 1019801797}
   - component: {fileID: 1019801803}
   m_Layer: 0
-  m_Name: Item_1
+  m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -39435,7 +39435,7 @@ GameObject:
   - component: {fileID: 1247032705}
   - component: {fileID: 1247032711}
   m_Layer: 0
-  m_Name: Item_2
+  m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
